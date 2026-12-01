@@ -12,4 +12,5 @@ Below are the links to important HOA documents:
 * [Tree Standards](./documents/tree-standards) - detailed standards for tree heights and types.
 * [Fence Standards](./documents/fence-standards) - detailed standards for fence material and height.
 * [Parking Code](./documents/parking-code) - copy of the parking regulations of the City of Bothell, as detailed in Chapter 10.30 of the Bothell Municipal Code. It outlines various rules to ensure orderly and safe parking within the city, including prohibitions on parking near driveways, obstructing traffic, and parking within fire lanes and in front of mailboxes.
-* [Bylaws](./documents/bylaws) - bylaws for the HOA non-profit entity. 
+* [Bylaws](./documents/bylaws) - bylaws for the HOA non-profit entity.
+* [Standing Agenda for Board Meetings](./documents/standing-agenda) - agenda items for board meetings.
