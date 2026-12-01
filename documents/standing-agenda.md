@@ -4,8 +4,6 @@ title: "Standing Agenda for Board Meetings"
 categories: general
 ---
 
-## Standing Agenda for Board Meetings
-
 1. Call to Order
 2. Roll Call / Establish Quorum
 3. Approval of Agenda
@@ -16,3 +14,5 @@ categories: general
 8. New Business
 9. Open Discussion
 10. Adjournment
+
+Please refer to the Calendar in [Buildium](https://nchhoa.managebuilding.com/Resident/portal) for the scheduled dates and times of board meetings.
